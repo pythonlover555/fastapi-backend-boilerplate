@@ -49,3 +49,6 @@ aiofiles==24.1.0
 
 # Rate Limiting
 slowapi==0.1.9
+
+# Pre-commit hooks
+pre-commit==4.3.0
